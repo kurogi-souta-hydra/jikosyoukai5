@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <title>Profile Site</title>
+    <meta name="description" content="プロフィールや趣味、制作物などを紹介しているサイトです。">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="img/common/favicon.ico">
+    <link rel="apple-touch-icon" href="img/common/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/top.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+  </head>
+
+  <body>
+    <!-- header -->
+    <header id="header">
+      <h1 class="logo">
+        <a href="index.html">
+          <img src="img/common/logo.svg" alt="Profile Site">
+        </a>
+      </h1>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <nav class="navi">
+        <ul class="menu">
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="profile.html">趣味</a></li>
+          <li><a href="portfolio.html">制作物</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- /header -->
+
+    <main>
+      <div class="mainvisual">
+        <div class="img">
+          <img src="img/top/FF14guridania.png" alt="">
+        </div>
+      </div>
+
+      <!-- profile -->
+      <section id="profile">
+        <div class="profile-item wrapper">
+          <div class="img">
+            <img src="img/top/FrostHydra.png" alt="FrostHydraの画像">
+            <div class="circle">Frost Hydra</div>
+          </div>
+          <div class="detail">
+            <h2 class="section-title">
+              <span class="en">PROFILE</span>
+              <!-- <span class="ja">自己紹介</span> -->
+            </h2>
+            <p>名前は黒木 蒼太！ハンドルネームはHydraです！</p>
+            <p>テラリアというゲームのFrostHydraから名付けた<br>お気に入りの名前です！</p>
+          </div>
+        </div>
+      </section>
+      <!-- /profile -->
+       
+      <section class="profilebtn">
+        <div class="profile-item wrapper">
+          <div class="img">
+            <img src="img/top/FF14kuritawa.png" alt="">
+          </div>
+          <div class="text">
+            <h2 class="section-title-l">
+              <span class="en">PROFILE</span>
+              <span class="ja">趣味</span>
+            </h2>
+            <p class="description">趣味について詳しく紹介しているページです。</p>
+            <a class="btn" href="profile.html">詳細を見る</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfoliobtn">
+        <div class="profile-item wrapper">
+          <div class="text">
+            <h2 class="section-title-l">
+              <span class="en">PORTFOLIO</span>
+              <span class="ja">制作物</span>
+            </h2>
+            <p class="description">制作物について紹介しているページです。</p>
+            <a class="btn" href="portfolio.html">詳細を見る</a>
+          </div>
+          <div class="img">
+            <img src="img/top/FF14a-moro-to.png" alt="">
+          </div>
+        </div>
+      </section>
+
+      <section class="contact">
+        <h2 class="section-title">お問い合わせ</h2>
+        <div class="inner wrapper">
+          <p class="text">ご不明点は<br class="sp">下記からお気軽にご連絡ください。</p>
+          <a class="btn" href="contact.html">お問い合わせはこちら</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer id="footer">
+      <div class="inner wrapper">
+        <div class="logo">
+          <img src="img/common/logo.svg" alt="Profile Site">
+        </div>
+        <ul class="menu">
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="profile.html">趣味</a></li>
+          <li><a href="portfolio.html">制作物</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <p class="copyright">© SQUARE ENIX</p>
+    </footer>
+    <!-- /footer -->
+  </body>
+</html>

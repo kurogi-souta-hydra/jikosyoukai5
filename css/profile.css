@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+/*-------------------------------------------
+ゲームタイトル
+-------------------------------------------*/
+.game-table {
+  overflow-x: auto;
+  padding: 0 20px;
+  margin-bottom: 80px;
+}
+.game-table .table {
+  width: 900px;
+  border-collapse: collapse;
+  margin: 0 auto;
+  table-layout: fixed;
+}
+.game-table .table th,
+.game-table .table td {
+  border: solid 1px #707070;
+  padding: 20px;
+}
+.game-table .table thead th {
+  background-color: #b5dfbd;
+  font-weight: 500;
+}
+.game-table .table tbody td {
+  font-size: 18px;
+  text-align: center;
+}
+
+/*-------------------------------------------
+スマートフォン
+-------------------------------------------*/
+@media screen and (max-width: 767px) {
+  /*-------------------------------------------
+  ゲームタイトル
+  -------------------------------------------*/
+  .game-table {
+    margin-bottom: 40px;
+  }
+  .game-table .table {
+    width: 600px;
+  }
+  .game-table .table th,
+  .game-table .table td {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .game-table .table tbody td {
+    font-size: 14px;
+  }
+}
